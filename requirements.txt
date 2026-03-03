@@ -1,0 +1,19 @@
+# R Package Requirements for NFHS Care-Seeking Analysis
+# Install using: install.packages(readLines("requirements.txt"))
+
+haven
+tidyverse
+dplyr
+ggplot2
+survey
+sandwich
+lmtest
+broom
+modelsummary
+MatchIt
+nnet
+randomForest
+xgboost
+pROC
+car
+margins

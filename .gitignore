@@ -1,0 +1,49 @@
+# Data Protection - Large DTA files (can be re-obtained from DHS)
+data/*.DTA
+data/*.dta
+
+# R/RStudio
+.Rhistory
+.RData
+.Rproj.user
+*.Rproj
+.Rmd_cache
+.Rmd_html_cache
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+__pycache__/
+
+# Environment
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+.gitkeep
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
+.~lock*
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Build outputs
+*.pdf
+*.docx
+~$*
+
+# CSV exports (optional - adjust as needed)
+# output/*.csv
+
+# Logs
+*.log
